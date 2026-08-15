@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap');
+
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-display: 'Kanit', system-ui, sans-serif;
+    --font-body: 'Noto Sans Thai', system-ui, sans-serif;
+
+    --color-sand: #F8FAFC;
+    --color-oat: #EFF6FF;
+    --color-card: #FFFFFF;
+    --color-sage: #3B82F6;
+    --color-sage-light: #60A5FA;
+    --color-terracotta: #C66B3D;
+    --color-ochre: #C08E3A;
+    --color-moss: #2563EB;
+    --color-moss-light: #3B82F6;
+    --color-danger: #B85C4A;
+    --color-danger-light: #D4836F;
+    --color-surface: #FFFFFF;
+    --color-surface-hover: #F8FAFC;
+    --color-text: #1E293B;
+    --color-text-muted: #64748B;
+    --color-text-light: #94A3B8;
+    --color-border: #E2E8F0;
+}
+
+/* Breathing animation for stat numbers */
+@keyframes breathe {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.85; }
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background-color: var(--color-sand);
+}
+
+/* Soft scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-sand);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-oat);
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-moss);
+}
